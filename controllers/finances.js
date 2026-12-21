@@ -52,7 +52,7 @@ const updateEnvelope = handler("updateEnvelope", 200, ({ id, ...b }) => service.
 const reorderEnvelopes = handler("reorderEnvelopes", 200, ({ ids }) => service.reorderEnvelopes(repo, ids));
 
 const addSchedule = handler("addSchedule", 201, ({ today, ...b }) => service.addSchedule(repo, b, today));
-const updateSchedule = handler("updateSchedule", 200, ({ id, ...b }) => service.updateSchedule(repo, id, b));
+const updateSchedule = handler("updateSchedule", 200, ({ id, today, ...b }) => service.updateSchedule(repo, id, b, today));
 const removeSchedule = handler("removeSchedule", 200, ({ id }) => service.removeSchedule(repo, id));
 
 module.exports = {
